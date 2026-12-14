@@ -53,3 +53,113 @@ public class bank {
 		
 	}
 }
+//student detail
+	class student{
+		private String name;
+		private int mark;
+//		set method
+		public void setName(String name) {
+			this.name=name;
+			
+		}
+		public void setMark(int mark) {
+			if(mark>=0&&mark<=100){
+			this.mark=mark;
+			}else {
+				System.out.println("invalid mark");
+				
+				
+			}
+		}
+			//get method
+		public String getName() {
+			return name;
+			
+		}
+		public int getMark() {
+			return mark;
+		}
+		
+//	display method
+	public void display() {
+		System.out.println("Student Name:"+ getName());
+		System.out.println("Student Mark:"+getMark());
+	}
+	public static void main (String[]args) {
+		student s=new student();
+		s.setName("kanishka");
+		s.setMark(89);
+		s.display();
+			}
+	}
+public class employee {
+	private String employeeName;
+	private double salary;
+//	setter  method
+	public void setemployeename(String employename) {
+		this.employeeName=employeeName;
+		}
+	public void setsalary(double salary) {
+		if(salary>=0) {
+			this.salary=salary;
+			
+		}else {
+			System.out.println("Invalid salary");
+		}
+			}
+//	getter method
+	public String getEmployeeName() {
+		return employeeName;
+		
+	}
+	public double getsalary() {
+		return  salary;
+	}
+//	display method
+	public void display() {
+		System.out.println("EmployeeName:"+getEmployeeName());
+		System.out.println("Employeesalary:"+getsalary());
+	}
+	public static void main(String[]args) {
+		employee e= new employee();
+		e.setemployeename("kanishka");
+		e.setsalary(50.000);
+		e.display();
+	}
+
+}
+//abstract 
+abstract class vechile{
+//	abstract method
+	abstract void start();
+}
+//child1
+class car extends vechile{
+	void start() {
+		System.out.println("car start with a key");
+	}
+	
+}
+//child c2
+class bike extends vechile{
+	void start() {
+		System.out.println("bike starts with a self care of button");
+	}
+	
+}
+//Main class
+class vehicleDemo{
+	public static void main(String[] args) {
+
+	    car c = new car();
+	    bike b = new bike();
+
+	    c.start();
+	    b.start();
+	}
+
+	}
+	
+
+	
+
