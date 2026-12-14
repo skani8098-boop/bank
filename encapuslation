@@ -1,0 +1,55 @@
+package itproject;
+
+public class bank {
+//	private variables
+	private String accountholder;
+	private int accountnumber;
+	private double balance;
+//	setter methods
+	public void setAccountHolder(String name) {
+		accountholder=name;
+	}
+	public void setAccountNumber(int number) {
+		accountnumber=number;
+	}
+	public void setBalance(double amount) {
+		balance=amount;
+	}
+//	getter method
+	public String getAcountHolder() {
+		return  accountholder;
+		
+	}
+	public int getAccountNumber() {
+		return accountnumber;
+		
+	}
+	public  double getBalance() {
+		return balance ;
+	}
+//	deposite method
+	public void deposite(double  amount)
+	{
+		if(amount>0) {
+			balance=balance+amount;
+			System.out.println("deposite amount:"+amount);
+		}else {
+			System.out.println("Invalid");
+		}
+		
+	}
+//	main method
+	public static  void main(String[]args) {
+		bank obj=new bank();
+		obj.setAccountHolder("kanishka");
+		obj.setAccountNumber(67676);
+		obj.setBalance(5000);
+		
+		System.out.println("Account holder:"+obj.getAcountHolder());
+		System.out.println("Account number:"+obj.getAccountNumber());
+		System.out.println("intial balance:"+obj.getBalance());
+		System.out.println("update balance:"+obj.getBalance());
+				
+		
+	}
+}
